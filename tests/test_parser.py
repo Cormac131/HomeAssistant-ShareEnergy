@@ -72,6 +72,9 @@ class TestShareEco7Keypad:
     def test_night_rate_parsed(self, parsed):
         assert parsed["share_eco7_keypad"]["night_rate"] == 15.56
 
+    def test_heat_rate_parsed(self, parsed):
+        assert parsed["share_eco7_keypad"]["heat_rate"] == 15.56
+
     def test_standing_charge_parsed(self, parsed):
         assert parsed["share_eco7_keypad"]["standing_charge"] == 16.67
 

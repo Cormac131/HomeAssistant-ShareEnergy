@@ -29,6 +29,7 @@ A HACS custom integration that scrapes live energy tariff prices from [share-ene
 | `sensor.share_ev_keypad_standing_charge` | Share EV Keypad standing charge | p/day |
 | `sensor.share_eco_7_keypad_day_rate` | Share Eco 7 Keypad day rate | p/kWh |
 | `sensor.share_eco_7_keypad_night_rate` | Share Eco 7 Keypad night rate | p/kWh |
+| `sensor.share_eco_7_keypad_heat_rate` | Share Eco 7 Keypad heat rate | p/kWh |
 | `sensor.share_eco_7_keypad_standing_charge` | Share Eco 7 Keypad standing charge | p/day |
 
 All prices are **inc. VAT** as shown on the website. Prices refresh every hour.

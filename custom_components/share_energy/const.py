@@ -31,7 +31,7 @@ TARIFFS = {
     "share_eco7_keypad": {
         "name": "Share Eco 7 Keypad",
         "search_text": "Share Eco 7 Keypad",
-        "rates": ["day_rate", "night_rate", "standing_charge"],
+        "rates": ["day_rate", "night_rate", "heat_rate", "standing_charge"],
     },
 }
 
