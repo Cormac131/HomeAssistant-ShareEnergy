@@ -6,6 +6,6 @@
   "documentation": "https://github.com/Cormac131/HomeAssistant-ShareEnergy",
   "iot_class": "cloud_polling",
   "issue_tracker": "https://github.com/Cormac131/HomeAssistant-ShareEnergy/issues",
-  "requirements": ["beautifulsoup4==4.12.3"],
-  "version": "1.1.0"
+  "requirements": ["beautifulsoup4>=4.12.3"],
+  "version": "1.1.1"
 }
