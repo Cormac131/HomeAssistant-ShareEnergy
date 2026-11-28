@@ -56,7 +56,7 @@ jobs:
             --body "$(cat <<'EOF'
           ## Scrape health check failed
 
-          The scheduled live scrape test failed on **$(date -u +"%Y-%m-%d")**, which means one or more tariff prices could not be extracted from [share-energy.com/residential-tabs](https://share-energy.com/residential-tabs).
+          The scheduled live scrape test failed on **$(date -u +"%Y-%m-%d")**, which means one or more tariff prices could not be extracted from [share-energy.com/residential-2026](https://share-energy.com/residential-2026).
 
           ### Likely causes
           - The website HTML structure has changed (class names, element hierarchy, tab rendering)
@@ -64,7 +64,7 @@ jobs:
           - The website is temporarily unavailable
 
           ### What to do
-          1. Visit [share-energy.com/residential-tabs](https://share-energy.com/residential-tabs) and check the page renders correctly
+          1. Visit [share-energy.com/residential-2026](https://share-energy.com/residential-2026) and check the page renders correctly
           2. Inspect the HTML source and compare against the regex patterns in [`coordinator.py`](../../blob/main/custom_components/share_energy/coordinator.py)
           3. Update `_LABEL_RE` patterns or the `_parse_page` logic as needed
           4. Run `pytest tests/test_live.py -v` locally to confirm the fix

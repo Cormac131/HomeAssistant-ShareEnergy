@@ -23,5 +23,5 @@ class ShareEnergyConfigFlow(config_entries.ConfigFlow, domain=DOMAIN):
         return self.async_show_form(
             step_id="user",
             data_schema=vol.Schema({}),
-            description_placeholders={"url": "https://share-energy.com/residential-tabs"},
+            description_placeholders={"url": "https://share-energy.com/residential-2026"},
         )
