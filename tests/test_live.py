@@ -43,8 +43,12 @@ class TestLiveScrape:
         ("share_eco7", "standing_charge"),
         ("share_24_keypad", "unit_rate"),
         ("share_24_keypad", "standing_charge"),
+        ("share_ev_keypad", "day_rate"),
+        ("share_ev_keypad", "night_rate"),
+        ("share_ev_keypad", "standing_charge"),
         ("share_eco7_keypad", "day_rate"),
         ("share_eco7_keypad", "night_rate"),
+        ("share_eco7_keypad", "heat_rate"),
         ("share_eco7_keypad", "standing_charge"),
     ])
     def test_rate_is_scraped(self, live_data, tariff_key, rate_key):
@@ -65,6 +69,13 @@ class TestLiveScrape:
             ("share_ev", "night_rate"),
             ("share_eco7", "day_rate"),
             ("share_eco7", "night_rate"),
+            ("share_ev_keypad", "day_rate"),
+            ("share_ev_keypad", "night_rate"),
+            ("share_24_keypad", "unit_rate"),
+            ("share_eco7", "heat_rate"),
+            ("share_eco7_keypad", "day_rate"),
+            ("share_eco7_keypad", "night_rate"),
+            ("share_eco7_keypad", "heat_rate"),
         ]:
             value = live_data.get(tariff_key, {}).get(rate_key)
             if value is not None:
@@ -79,6 +90,7 @@ class TestLiveScrape:
             ("share_ev", "standing_charge"),
             ("share_eco7", "standing_charge"),
             ("share_24_keypad", "standing_charge"),
+            ("share_ev_keypad", "standing_charge"),
             ("share_eco7_keypad", "standing_charge"),
         ]:
             value = live_data.get(tariff_key, {}).get(rate_key)

@@ -1,5 +1,5 @@
 DOMAIN = "share_energy"
-SCRAPE_URL = "https://share-energy.com/residential-tabs"
+SCRAPE_URL = "https://share-energy.com/residential-2026"
 DEFAULT_SCAN_INTERVAL = 3600  # 1 hour
 
 TARIFFS = {
@@ -10,12 +10,12 @@ TARIFFS = {
     },
     "share_ev": {
         "name": "Share EV",
-        "search_text": "Share EV",
+        "search_text": "Share EV Credit",
         "rates": ["day_rate", "night_rate", "standing_charge"],
     },
     "share_eco7": {
         "name": "Share Eco 7",
-        "search_text": "Share Eco 7",
+        "search_text": "Share Eco 7 Credit",
         "rates": ["day_rate", "night_rate", "heat_rate", "standing_charge"],
     },
     "share_24_keypad": {
@@ -23,10 +23,15 @@ TARIFFS = {
         "search_text": "Share 24 Keypad",
         "rates": ["unit_rate", "standing_charge"],
     },
+    "share_ev_keypad": {
+        "name": "Share EV Keypad",
+        "search_text": "Share EV Keypad",
+        "rates": ["day_rate", "night_rate", "standing_charge"],
+    },
     "share_eco7_keypad": {
         "name": "Share Eco 7 Keypad",
         "search_text": "Share Eco 7 Keypad",
-        "rates": ["day_rate", "night_rate", "standing_charge"],
+        "rates": ["day_rate", "night_rate", "heat_rate", "standing_charge"],
     },
 }
 

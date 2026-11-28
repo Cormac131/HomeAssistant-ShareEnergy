@@ -54,12 +54,26 @@ class TestShare24Keypad:
         assert parsed["share_24_keypad"]["standing_charge"] == 16.67
 
 
+class TestShareEVKeypad:
+    def test_day_rate_parsed(self, parsed):
+        assert parsed["share_ev_keypad"]["day_rate"] == 36.49
+
+    def test_night_rate_parsed(self, parsed):
+        assert parsed["share_ev_keypad"]["night_rate"] == 17.19
+
+    def test_standing_charge_parsed(self, parsed):
+        assert parsed["share_ev_keypad"]["standing_charge"] == 16.67
+
+
 class TestShareEco7Keypad:
     def test_day_rate_parsed(self, parsed):
         assert parsed["share_eco7_keypad"]["day_rate"] == 32.04
 
     def test_night_rate_parsed(self, parsed):
         assert parsed["share_eco7_keypad"]["night_rate"] == 15.56
+
+    def test_heat_rate_parsed(self, parsed):
+        assert parsed["share_eco7_keypad"]["heat_rate"] == 15.56
 
     def test_standing_charge_parsed(self, parsed):
         assert parsed["share_eco7_keypad"]["standing_charge"] == 16.67

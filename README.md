@@ -7,7 +7,7 @@
 [![License][license-shield]](LICENSE)
 [![BuyMeCoffee][buymecoffeebadge]][buymecoffee]
 
-A HACS custom integration that scrapes live energy tariff prices from [share-energy.com](https://share-energy.com/residential-tabs) and exposes them as Home Assistant sensor entities.
+A HACS custom integration that scrapes live energy tariff prices from [share-energy.com](https://share-energy.com/residential-2026) and exposes them as Home Assistant sensor entities.
 
 ## Sensors created
 
@@ -24,8 +24,12 @@ A HACS custom integration that scrapes live energy tariff prices from [share-ene
 | `sensor.share_eco_7_standing_charge` | Share Eco 7 standing charge | p/day |
 | `sensor.share_24_keypad_unit_rate` | Share 24 Keypad unit rate | p/kWh |
 | `sensor.share_24_keypad_standing_charge` | Share 24 Keypad standing charge | p/day |
+| `sensor.share_ev_keypad_day_rate` | Share EV Keypad day rate | p/kWh |
+| `sensor.share_ev_keypad_night_rate` | Share EV Keypad night rate | p/kWh |
+| `sensor.share_ev_keypad_standing_charge` | Share EV Keypad standing charge | p/day |
 | `sensor.share_eco_7_keypad_day_rate` | Share Eco 7 Keypad day rate | p/kWh |
 | `sensor.share_eco_7_keypad_night_rate` | Share Eco 7 Keypad night rate | p/kWh |
+| `sensor.share_eco_7_keypad_heat_rate` | Share Eco 7 Keypad heat rate | p/kWh |
 | `sensor.share_eco_7_keypad_standing_charge` | Share Eco 7 Keypad standing charge | p/day |
 
 All prices are **inc. VAT** as shown on the website. Prices refresh every hour.
